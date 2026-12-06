@@ -3,17 +3,17 @@ pipeline{
     stages{
         stage('Build'){
             steps{
-                echo 'Building...'
+                echo 'Building from Intergation branch...'
             }
         }
         stage('Test'){
             steps{
-                echo 'Testing...'
+                echo 'Testing from Intergation branch...'
             }
         }
         stage('Deploy'){
             steps{
-                echo 'Deploying...'
+                echo 'Deploying from Intergation branch...'
             }
         }
     }
